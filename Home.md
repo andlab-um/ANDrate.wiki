@@ -2,7 +2,7 @@ Welcome to the ANDrate wiki!
 
 # ANDrate documentation
 
-Start here to install the toolbox, run a synthetic demonstration, and understand exported data.
+Start here to learn everything you need for the toolbox
 
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
