@@ -1,6 +1,7 @@
 Welcome to the ANDrate wiki!
 
 # ANDrate documentation
+![alt](https://github.com/andlab-um/ANDrate/blob/main/readme_files/logo.png)
 
 Start here to learn everything you need for the toolbox
 
