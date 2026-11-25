@@ -11,4 +11,3 @@ Start here to install the toolbox, run a synthetic demonstration, and understand
 - [Eye Tracking and Data](Eye-Tracking-and-Data)
 - [Analysis](Analysis)
 - [Troubleshooting](Troubleshooting)
-- [Packaging and Release](Packaging-and-Release)
