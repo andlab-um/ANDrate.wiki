@@ -4,13 +4,9 @@
 
 WebGazer estimates gaze from webcam input in the browser. Calibration uses nine targets with five clicks per target, followed by a five-second central fixation check. The score uses up to the first 50 valid gaze samples and converts mean pixel distance from the center into a bounded 0–100 score, normalized by half the window height.
 
-This score is not visual-angle accuracy and is not the percentage of samples correctly assigned to an area of interest. Window geometry, lighting, head movement, and camera conditions matter. Repeat calibration when prompted; use a consistent setup and review data quality. Some failure messages in the current interface mention 60 even if a different threshold was configured.
-
 ## What is saved
 
-The toolbox's gaze CSV exporter saves timestamps, estimated coordinates, region indicators, and a calibration score. It does not export webcam recordings. Camera processing occurs in the browser; model resources may be requested over the network if missing locally. This is a description of this implementation, not a comprehensive privacy audit.
-
-Gaze can inform attention checks. The current toolbox does not establish that a participant is human and has no validated AI-agent detection classifier.
+The toolbox's gaze CSV exporter saves timestamps, estimated coordinates, region indicators, and a calibration score. It does not export webcam recordings. Camera processing occurs in the browser; model resources may be requested over the network if missing locally.
 
 ## CSV schemas
 
